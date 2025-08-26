@@ -1,0 +1,94 @@
+.one{
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+
+
+.main{
+    background: rgb(66, 122, 139);
+    height: 300px;
+    width: 400px;
+    position: absolute;
+    text-align: center;
+    border-radius: 15px;
+   margin-top: 400px;
+    border: 2px solid rgba(9, 9, 9, 0.889);
+    box-shadow: 0px 0px 15px black;
+    
+
+}
+ .input1{
+    background: rgba(16, 16, 16, 0.6);
+    color: white;
+    width: 50%;
+    height: 8%;
+    border-radius: 10px;
+    font-size: 15px;
+ }
+.button1{
+    background: rgb(236, 188, 12);
+    width: 70px;
+    height: 10%;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.error{
+    color: white;
+}
+.ply1{
+    color:rgba(255, 0, 0, 0.675);
+}
+
+
+/* plyer tow */
+.input2{
+    background: rgba(16, 16, 16, 0.6);
+    color: white;
+    width: 50%;
+    height: 8%;
+    border-radius: 10px;
+    font-size: 15px;
+ }
+.button2{
+    background: rgb(236, 188, 12);
+    width: 70px;
+    height: 10%;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.ply2{
+    display: none;
+}
+
+.button2{
+    display: none;
+}
+.input2{
+    display: none;
+}
+.error1{
+    display: none;
+    color: white;
+}
+        
+.chance{
+    color: rgb(14, 27, 207);
+    
+}
+
+.er{
+    color: rgba(255, 0, 0, 0.806);
+}
+.er1{
+    color: aqua;
+}
+
+.ply2{
+    color: aqua;
+}
+
+
